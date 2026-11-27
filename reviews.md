@@ -8,11 +8,10 @@ What I already know, but need to revisit so I don't forget. Maintained by The Pr
 
 | Unit | Source | Next Review | Interval | Streak | Topic / Question |
 | --- | --- | --- | --- | --- | --- |
-| Articles & Prepositions | `articles-and-prepositions-c1` | 2026-11-20 | 1 day | 2 | Collocation: "depend on" + embedded wh- clause |
-| Articles & Prepositions | `articles-and-prepositions-c1` | 2026-11-22 | 3 days | 3 | Expressing duties: "responsible for" + parallel gerunds |
-| Articles & Prepositions | `articles-and-prepositions-c1` | 2026-11-20 | 1 day | 1 | Uncountable noun: "advice" / "advice on" (noun vs verb check) |
-| Articles & Prepositions | `articles-and-prepositions-c1` | 2026-11-20 | 7 days | 2 | Zero article: "work" (uncountable) vs "job" |
-| Advanced Phrasal Verbs | `phrasal-verbs-c1.md` | 2026-11-20 | 7 days | 2 | Phrasal Verb: "run [something] by [someone]" |
+| Advanced Phrasal Verbs | `phrasal-verbs-c1.md` | 2026-11-30 | 3 days | 3 | Phrasal Verb: "phase out" (passive voice with system subject) |
+| Articles & Prepositions | `articles-and-prepositions-c1` | 2026-11-30 | 3 days | 2 | Zero article: "work" (uncountable) vs "job" |
+| Articles & Prepositions | `articles-and-prepositions-c1` | 2026-11-23 | 3 days | 2 | Uncountable noun: "advice" / "advice on" |
+| Advanced Phrasal Verbs | `phrasal-verbs-c1.md` | 2026-12-05 | 15 days | 3 | Phrasal Verb: "run [something] by [someone]" |
 | Articles & Prepositions | `articles-and-prepositions-c1` | 2026-11-28 | 15 days | 4 | Collocation: "good at" + gerund/noun |
 | Spontaneous Speaking | `describe-image-framework.md` | 2026-12-02 | 15 days | 3 | SPIC Method: C1 abstract conclusion framing |
 | Articles & Prepositions | `articles-and-prepositions-c1` | 2026-11-26 | 15 days | 4 | Funnel Method (Time): "next Wednesday at 3:00 p.m." |
@@ -21,21 +20,36 @@ What I already know, but need to revisit so I don't forget. Maintained by The Pr
 | Advanced Phrasal Verbs | `phrasal-verbs-c1.md` | 2026-11-26 | 15 days | 4 | Grammar: Inseparable phrasal verb position ("look into it") |
 
 ## Next Steps
-- Next Session (Friday, 2026-11-20):
+- Next Session (Monday, 2026-11-30):
   - **Block 1: Failure Pile Priority Clearance (Unassisted):**
-    1. `phase out` + passive voice with system subject (Streak 1 -> GRADUATION ATTEMPT).
-  - **Block 2: Spaced Repetition Ladder Reviews:**
-    2. `depend on` + embedded clause (1-Day Ladder Check, Streak 2).
-    3. Uncountable noun `advice` / `advice on` (Rapid 1-Day Check, noun vs verb).
-    4. Zero article: `work` (uncountable) vs `job` (7-Day Ladder Review).
-    5. Phrasal Verb: `run [something] by [someone]` (7-Day Ladder Review).
-  - **Block 3: Elsa Sentence Creation Challenges (Logged 2026-11-19):**
-    6. Plural Count & Preposition Cleanup (*new proposals regarding innovative solutions*).
-    7. Abstract Process Countability & Zero Article (*tech adoption is critical for our team*).
-    8. Correlative Conjunction & Noun Adjunct (*not only essential for the engineering team, but also for other teams*).
-    9. Work vs Job Precision (*workflows in our work / across our operations*).
-  - **Block 4: Mode E (Shadowing & Prosody):**
-    10. Executive engineering narrative prosody notation (`/`, `//`, `CAPS`) + Active Recall reconstruction.
+    1. `depend on` + embedded wh- question clause (Streak 0 -> Streak 1; zero `does` inversion).
+    2. `responsible for` + parallel gerunds (Streak 0 -> Streak 1; zero `the` before active gerund).
+  - **Block 2: Spaced Repetition Ladder Checks:**
+    3. Uncountable noun `advice` / `advice on` (3-Day check, due 2026-11-23).
+    4. Four 15-Day Mastery Checks (Time Funnel, Place Container, `iron out`, `look into it` + `good at`).
+    5. `phase out` + passive voice & `work` vs `job` (3-Day Ladder Checks, due 2026-11-30).
+  - **Block 3: Elsa Forensic Challenges (13 Screenshots Logged 2026-11-21):**
+    6. Word Order: Adverbs Splitting Verbs & Objects (*analyze this in detail*, never *analyze in detail this*).
+    7. Object Complement Adjective Order (*have 5G technology available*, never *have available 5G*).
+    8. Embedded Question Inversion Relapse (*check how I can add...*, never *how can I add*).
+    9. Dependent Preposition & Gerund with Think (*thinking about task management / thinking of adding...*).
+    10. Gerund Subject & Mass Noun Software (*Integrating project management software...*, no *a software*).
+    11. C1 Impersonal Passive with "It" (*It is widely believed / recognized that...* vs dummy *it*).
+    12. Collocations: *in more detail*, *let you know if there are any updates*, *for now*.
+  - **Block 4: Elsa Open-Ended Conversation Challenges (4 Screenshots Logged 2026-11-25):**
+    13. Zero Possessive & Transitive `help`: *At work, we recently integrated... to help us... these agents work*.
+    14. Training Collocation & Past Simple: *we conducted / held several training sessions on...* (never *give train*).
+    15. Linking Verb + Adjective vs Action + Adverb: *These sessions were smooth / went smoothly* (never *was smoothly*).
+    16. Complete Gerund Subject Upgrade: *Learning how to operate these new agents was the most valuable part*.
+  - **Block 5: Elsa Role-Play & Gap Challenges (9 Screenshots Logged 2026-11-27):**
+    17. Noun Compound & Direct Question Auxiliary (*this file attachment will work in this software / how do you imagine...*).
+    18. Verb Complementation `want + obj + to` (*How do you want task management to work...*, never *works*).
+    19. Embedded Question Inversion Relapse (*I understand what specific features you are looking for*, never *are you looking*).
+    20. Possessive `'s` & `helpful in + gerund` (*The team leader's feedback was very helpful in improving...*).
+    21. Uncountable `communication` Relapse (*if we don't have effective and open communication*, never *an*).
+    22. Noun Adjunct & Quantifier (*artificial intelligence technologies... the entire workflow*, never *intelligent / the all the*).
+  - **Block 6: Mode E (Shadowing & Prosody):**
+    23. Executive engineering narrative prosody notation (`/`, `//`, `CAPS`) + Active Recall reconstruction.
 
 ## Sessions
 
@@ -60,3 +74,5 @@ What I already know, but need to revisit so I don't forget. Maintained by The Pr
 | 2026-11-17 | Standard Maintenance (30m) | 5 Passed (1st try), 1 Retry | Graduated "phase out" + duration "over" back to reviews.md (Streak 2). Reconstructed "depend on" embedded clause on retry (Streak 0). Advanced "responsible for" + gerund to Streak 1 unassisted. Advanced SPIC Method conclusion framing to 15-day ladder (Streak 3). Cleared "have trouble [verb-ing]" (1st try) and abstract mass countability "open communication for effective teamwork" (1st try). |
 | 2026-11-18 | Comprehensive Sprint (Deep Dive) | 12 Passed (1st try), 3 Retries | GRADUATED "responsible for" + parallel gerunds to reviews.md (Streak 2 unassisted). Advanced "depend on" + indirect clause to Streak 1 unassisted. Reinforced passive voice with "phase out" on retry (Streak 0). Cleared OSASCOMP cumulative adjective order without "and" on retry. Cleared Block 4 Elsa gaps: gerund subject without "it" on retry, negative purpose "not to lose sight of", attribution idiom "with the help of", "asking the client to send it again", "responded very well", and "relationships within the team". Cleared Block 5 Elsa gaps: stative "agrees with" (no "is agree"), buffer collocation & plural agreement ("add two more weeks / any issues to fix them"), technical elevation ("perform extensive testing to validate"), ongoing present continuous ("are currently developing an agent"), tripartite parallel gerunds after preposition "with", and goal complementation ("the main goals are to build... backend and frontend"). |
 | 2026-11-19 | Growth Session (60m) | 4 Passed (1st try), 1 Retry | GRADUATED "depend on" + embedded wh- clause to reviews.md (Streak 2 unassisted). Advanced "phase out" + passive voice to Streak 1 in fails.md unassisted. Advanced "responsible for" + parallel gerunds to Streak 3 (3-day interval). Corrected noun vs verb "advice on" on retry. Executed Mode B Jira Incident #INC-8492 response to Marcus Vance with 100% target integration (ongoing aspect, wh- clause dependency, and validation chunk). |
+| 2026-11-20 | Growth Session (60m) | 8 Passed (1st try), 1 Retry | GRADUATED "phase out" + passive voice to reviews.md (Streak 2 unassisted). FAILURE PILE IS 100% EMPTY! Advanced "depend on" to 3-day ladder (Streak 3). Advanced "advice on" to 3-day ladder (Streak 2). Advanced "run by" to 15-day ladder (Streak 3). Cleared "work" vs "job" on retry. Cleared Elsa Sprint: "proposals regarding innovative solutions", "tech adoption is critical", "digital literacy is not only... but also...", and "workflows in our daily work". |
+| 2026-11-27 | Priority Blitz (15m) | 2 Passed (1st try), 2 Returned to fails.md | Passed "work vs. job" (Streak 2, 3-day ladder) and passive "phase out" (Streak 3, 3-day ladder) unassisted. Caught two critical unassisted relapses on 3-day ladder: `depend on` embedded question `does` inversion and `responsible for` rogue `the` + bare verb (`the triage ... and coordinate`); both corrected on retry and returned to `fails.md` at Streak 0. |

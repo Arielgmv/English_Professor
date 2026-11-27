@@ -6,13 +6,21 @@ Getting it right with a hint also counts as a failure.
 
 ## In the Pile
 
-**Date:** 2026-11-18 | **Unit:** Advanced Phrasal Verbs
-- **Prompt:** Passive voice with phrasal verb "phase out" when system is subject.
-- **Your Answer:** "Our legacy on-premise authentication server will phase out over the next three quarters." (2026-11-18 initial attempt: active voice missing passive auxiliary *be* and participle *-ed*); retry passed: "Our legacy on-premise authentication server will be phased out over the next three quarters."; "The legacy authentication server will be phased out over the next two quarters." (2026-11-19 unassisted pass).
-- **Correct Answer:** "The legacy authentication server will be phased out over the next two quarters."
-- **Why:** "Phase out" is transitive. When the inanimate server is the subject, English requires passive voice (`will be phased out`). Calque of Spanish reflexive *se descontinuará*. Handled unassisted on 2026-11-19.
-- **Next Review:** 2026-11-20
-- **Streak:** 1 (Needs 1 more unassisted pass on a different day to graduate)
+**Date:** 2026-11-27 | **Unit:** Articles & Prepositions
+- **Prompt:** Expressing conditional dependency using "depend on" + embedded wh- question clause (transformed from direct question).
+- **Your Answer:** "The migration kick off depends on what security requirements does the client prioritize?" (2026-11-27 initial attempt: kept question auxiliary `does` and `?`); retry passed: "The migration kick-off depends on what security requirements the client prioritizes."
+- **Correct Answer:** "The migration kick-off depends on what security requirements the client prioritizes."
+- **Why:** Embedded indirect clauses inside a declarative statement MUST drop `do/does/did` and use affirmative `Subject + Verb` order (`the client prioritizes`), ending with a period (Murphy Unit 50). Passing on retry keeps streak at 0.
+- **Next Review:** 2026-11-30
+- **Streak:** 0 (Needs 2 consecutive unassisted passes on different days to graduate)
+
+**Date:** 2026-11-27 | **Unit:** Articles & Prepositions
+- **Prompt:** Expressing job duties using "responsible for" + parallel gerunds (zero "the").
+- **Your Answer:** "I was responsible for the triage incoming P1 alerts and coordinate root cause fixes with the backend team." (2026-11-27 initial attempt: rogue `the`, bare `triage` & `coordinate`); 1st retry: "I was responsible for the triaging incoming P1 alerts and coordinating..." (kept rogue `the`); 2nd retry passed: "I was responsible for triaging incoming P1 alerts and coordinating root cause fixes with the backend team."
+- **Correct Answer:** "I was responsible for triaging incoming P1 alerts and coordinating root cause fixes with the backend team."
+- **Why:** Preposition `for` governs both parallel actions as `-ing` gerunds (`triaging ... and coordinating`), and an active gerund taking a direct object NEVER takes `the` (Murphy Unit 60). Passing on retry keeps streak at 0.
+- **Next Review:** 2026-11-30
+- **Streak:** 0 (Needs 2 consecutive unassisted passes on different days to graduate)
 
 ## Overcome
 Failures that have left the pile. They are not deleted: they are proof that this works.
@@ -30,3 +38,4 @@ Failures that have left the pile. They are not deleted: they are proof that this
 - **2026-11-17:** Phrasal Verb "phase out" + duration preposition "over" (Advanced Phrasal Verbs & Prepositions of Time)
 - **2026-11-18:** Expressing job duties using "responsible for" + parallel gerunds unassisted (Articles & Prepositions)
 - **2026-11-19:** Collocation "depend on" + embedded wh- clause affirmative word order unassisted (Articles & Prepositions)
+- **2026-11-20:** Phrasal verb "phase out" + passive voice with system subject unassisted (Advanced Phrasal Verbs)
