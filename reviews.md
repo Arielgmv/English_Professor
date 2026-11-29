@@ -10,7 +10,6 @@ What I already know, but need to revisit so I don't forget. Maintained by The Pr
 | --- | --- | --- | --- | --- | --- |
 | Advanced Phrasal Verbs | `phrasal-verbs-c1.md` | 2026-11-30 | 3 days | 3 | Phrasal Verb: "phase out" (passive voice with system subject) |
 | Articles & Prepositions | `articles-and-prepositions-c1` | 2026-11-30 | 3 days | 2 | Zero article: "work" (uncountable) vs "job" |
-| Articles & Prepositions | `articles-and-prepositions-c1` | 2026-11-23 | 3 days | 2 | Uncountable noun: "advice" / "advice on" |
 | Advanced Phrasal Verbs | `phrasal-verbs-c1.md` | 2026-12-05 | 15 days | 3 | Phrasal Verb: "run [something] by [someone]" |
 | Articles & Prepositions | `articles-and-prepositions-c1` | 2026-11-28 | 15 days | 4 | Collocation: "good at" + gerund/noun |
 | Spontaneous Speaking | `describe-image-framework.md` | 2026-12-02 | 15 days | 3 | SPIC Method: C1 abstract conclusion framing |
@@ -22,11 +21,11 @@ What I already know, but need to revisit so I don't forget. Maintained by The Pr
 ## Next Steps
 - Next Session (Monday, 2026-11-30):
   - **Block 1: Failure Pile Priority Clearance (Unassisted):**
-    1. `depend on` + embedded wh- question clause (Streak 0 -> Streak 1; zero `does` inversion).
-    2. `responsible for` + parallel gerunds (Streak 0 -> Streak 1; zero `the` before active gerund).
+    1. `responsible for` + parallel gerunds (Streak 1 -> GRADUATION ATTEMPT; zero `the`).
+    2. `depend on` + embedded wh- question clause (Streak 0 -> Streak 1; zero `does`, transfer `-s`).
+    3. Uncountable `advice` / `guidance` + `on` (Streak 0 -> Streak 1; zero `a/an`).
   - **Block 2: Spaced Repetition Ladder Checks:**
-    3. Uncountable noun `advice` / `advice on` (3-Day check, due 2026-11-23).
-    4. Four 15-Day Mastery Checks (Time Funnel, Place Container, `iron out`, `look into it` + `good at`).
+    4. Five 15-Day Mastery Checks (Time Funnel, Place Container, `iron out`, `look into it`, `good at`).
     5. `phase out` + passive voice & `work` vs `job` (3-Day Ladder Checks, due 2026-11-30).
   - **Block 3: Elsa Forensic Challenges (13 Screenshots Logged 2026-11-21):**
     6. Word Order: Adverbs Splitting Verbs & Objects (*analyze this in detail*, never *analyze in detail this*).
@@ -76,3 +75,4 @@ What I already know, but need to revisit so I don't forget. Maintained by The Pr
 | 2026-11-19 | Growth Session (60m) | 4 Passed (1st try), 1 Retry | GRADUATED "depend on" + embedded wh- clause to reviews.md (Streak 2 unassisted). Advanced "phase out" + passive voice to Streak 1 in fails.md unassisted. Advanced "responsible for" + parallel gerunds to Streak 3 (3-day interval). Corrected noun vs verb "advice on" on retry. Executed Mode B Jira Incident #INC-8492 response to Marcus Vance with 100% target integration (ongoing aspect, wh- clause dependency, and validation chunk). |
 | 2026-11-20 | Growth Session (60m) | 8 Passed (1st try), 1 Retry | GRADUATED "phase out" + passive voice to reviews.md (Streak 2 unassisted). FAILURE PILE IS 100% EMPTY! Advanced "depend on" to 3-day ladder (Streak 3). Advanced "advice on" to 3-day ladder (Streak 2). Advanced "run by" to 15-day ladder (Streak 3). Cleared "work" vs "job" on retry. Cleared Elsa Sprint: "proposals regarding innovative solutions", "tech adoption is critical", "digital literacy is not only... but also...", and "workflows in our daily work". |
 | 2026-11-27 | Priority Blitz (15m) | 2 Passed (1st try), 2 Returned to fails.md | Passed "work vs. job" (Streak 2, 3-day ladder) and passive "phase out" (Streak 3, 3-day ladder) unassisted. Caught two critical unassisted relapses on 3-day ladder: `depend on` embedded question `does` inversion and `responsible for` rogue `the` + bare verb (`the triage ... and coordinate`); both corrected on retry and returned to `fails.md` at Streak 0. |
+| 2026-11-29 | Emergency Drill (15m) | 1 Passed (1st try), 2 Retries | Advanced `responsible for` + parallel gerunds (`validating... and automating...`, zero `the`) to Streak 1 unassisted in `fails.md`. On `depend on` + embedded wh- clause, dropped `does` cleanly and used S-V order, caught missing 3rd-person `-s` (`enforce` -> `enforces`), passed on retry (Streak 0). Caught double uncountable relapse on 3-day `advice` check (`an advice about a practical guidance`), fixed on retry (`practical advice on`) and moved to `fails.md` (Streak 0). |

@@ -116,3 +116,11 @@ The migration kick off depends on what security requirements the client prioriti
 I was responsible for the triage incoming P1 alerts and coordinate root-cause fixes with the backend team.
 I was responsible for the triaging incoming P1 alerts and coordinating root-cause fixes with the backend team.
 I was responsible for triaging incoming P1 alerts and coordinating root-cause fixes with the backend team.
+
+Our onboarding timeline depends on what compliance standards the customer enforce.
+Our onboarding timeline depends on what compliance standards the customer enforces.
+
+I was responsible for validating schema integrity, and automating rollback scripts.
+
+I will offer you an advice about a practical guidance regarding securing API endpoints.
+I will offer you practical advice on securing API endpoints
