@@ -123,4 +123,4 @@ Our onboarding timeline depends on what compliance standards the customer enforc
 I was responsible for validating schema integrity, and automating rollback scripts.
 
 I will offer you an advice about a practical guidance regarding securing API endpoints.
-I will offer you practical advice on securing API endpoints
+I will offer you practical advice on securing API endpoints.

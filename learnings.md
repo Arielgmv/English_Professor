@@ -5,7 +5,7 @@ The states: untouched → viewed → worked on → in review → mastered.
 "Mastered" is not marked by hand: it is earned by getting it right on different days. Neither I nor The Professor can just grant it.
 
 ## English C1 — Active Learning Path
-**Goal:** Reach C1 fluency for remote support and/or AI Engineering jobs.
+**Goal:** Reach C1 fluency for remote Implementation / Support / Solutions Engineer roles. AI is a differentiator, not the target title. Drills should favor UAT, stakeholder communication, onboarding/training, and incident-escalation scenarios.
 **Source:** `material/English-c1/`
 **Started:** October 28, 2026
 
@@ -14,6 +14,23 @@ The states: untouched → viewed → worked on → in review → mastered.
 | Advanced Phrasal Verbs         | `phrasal-verbs-c1.md`          | In review | 2026-11-12 | "Iron out" & "look into it" advanced to 15-day ladder. "Run it by" cleared to reviews.md. |
 | Articles & Prepositions        | `articles-and-prepositions-c1` | In review | 2026-11-12 | "Advice" advanced to 7-day ladder. "Responsible for" + gerund advanced to streak 1 in fails.md. |
 | Spontaneous Speaking Framework | `describe-image-framework.md`  | In review | 2026-11-11 | Full SPIC drill completed. Abstract conclusion advanced to 7-day ladder. |
+
+## Digital Marketing — Active Learning Path
+Goal: master organic digital marketing (COPA method) to run the Digital_Marketing_Business.
+Source: `material/Marketing/`
+Sessions conducted in English (doubles as C1 speaking practice). Market-facing artifacts (hooks, posts, offers) are written in Spanish.
+Started: December 2026 — units activate as the COPA sprint produces material.
+
+| Unit | Source File | State | Last Time | Notes |
+| --- | --- | --- | --- | --- |
+| Written Content Flywheel & COPA Ecosystem | `german-flywheel.pdf` | Worked on | 2026-11-30 | Mode A 4-question audit completed: volume as diagnostic filter, High vs. Low emotional states, 3-layer stack (COPA + Systeme.io + Hotmart webhooks), algorithm volatility & US modeling fix. |
+| The flywheel & recycling | german-flywheel.md | Untouched | — | Source exists NOW (German Alvarez PDF). Can start before paying. |
+| Comment mining & niche selection | copa-comment-mining.md | Untouched | — | Cerebro 1 replica; output feeds offers/ in the business project. |
+| Offer brief | copa-offer-brief.md | Untouched | — | From COPA sprint + 2021 workbook (items 5, 17–19). |
+| Hooks & 10-second rule | copa-hooks.md | Untouched | — | From COPA hook library ($37 sprint). |
+| High vs low emotional states | copa-emotional-states.md | Untouched | — | From COPA guide ($37 sprint). |
+| Funnel architecture | funnel-architecture.md | Untouched | — | LM → bump → upsell → webhook ($37 sprint). |
+
 
 ## Prepared Pieces
 Explanations and exercise sets that The Professor has prepared on screen. They are saved and can be reopened.

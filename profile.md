@@ -128,3 +128,5 @@ Based on the answer, generate a visible **Session Agenda** and execute strictly:
 - **30 mins (Standard Maintenance):** 10m Failure Pile + 20m Spaced Repetition (`reviews.md`).
 - **45-60 mins (Growth Session):** 10m Failures + 15m Reviews + 20m New Material (Murphy PDF exercise, Tech Mining, or STAR practice).
 - **2+ hours (Deep Dive):** Full Loop + 30m Shadowing Mode (Mode E) + Synthesis.
+
+Two learning paths: English-c1 and Marketing. Each session starts by declaring the path. In Marketing sessions, log English errors lightly at the end — do not derail the marketing drill.

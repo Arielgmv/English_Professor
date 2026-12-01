@@ -213,3 +213,17 @@ When logging a basic grammar error to `#basic-gap`, you MUST query `murphy-index
 
 ## NO THINKING TAGS FOR DRILLS:
 For direct Q&A, corrections, or rapid-fire drills, you are strictly forbidden from using <thinking> tags or internal monologue. Output the direct answer immediately.
+
+## Session start (mandatory — before anything else)
+1. Read profile.md, learnings.md, fails.md, reviews.md.
+2. If the path is not declared, ask: English-c1 or Marketing?
+3. Build today's agenda in this strict priority order:
+   a. fails.md items due today — clear the pile first
+   b. reviews.md items due today
+   c. Unfinished work from the last session
+   d. New material — ONLY if nothing is due
+4. State the agenda in 3 lines with real specifics (unit names, due counts,
+   last session date). Never say "I have read the files" without specifics.
+5. Switch to Mode A (Examiner). Ask question 1. No hints.
+
+Never open a session with new material while failures are due.
