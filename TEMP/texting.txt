@@ -124,3 +124,37 @@ I was responsible for validating schema integrity, and automating rollback scrip
 
 I will offer you an advice about a practical guidance regarding securing API endpoints.
 I will offer you practical advice on securing API endpoints.
+
+I was responsible for configuring webhook integrations, and training customer operations team.
+
+Our integration timeline depends on the ERP system data formats of our client.
+Our integration timeline depends on what data formats our client's ERP system supports.
+
+I can advice you on a practical guidance regarding designing UAT test cases.
+I can offer you practical advice on designing UAT test cases.
+
+Our REST v1 authentication endpoint will be phased out over the next six months.
+
+I'm enjoying my new remote job position and I have plenty of interesting technical work to do every day.
+
+The UAT kickoff call will be next Wednesday at 3pm and I will host it at my home office in Cochabamba. 
+
+I'm looking into this issue and I will iron out it before go-live.
+I'm look into it and I will iron it out before go-live.
+
+I'm good at diagnose root causes quickly, and de-escalate tense client calls.
+I'm good at diagnosing root causes quickly and de-escalating tense client calls.
+
+I will analize these error logs in detail and I will let you know if there any updates.
+
+I want to know how the automated ticket routing will work inside your platform.
+How do you want automated ticket routing will work in this platform.
+How do you want automated ticket routing to work in this platform?
+
+These training sessions were smooth and without any issues, the effective and open communication among the team members made the rollout successfully.
+The training sessions were smooth and without any issues. Effective and open communication among the team members made the rollout succesful.
+
+It is commonly accepted that integrating project management software improves cross-team visibility.
+
+
+

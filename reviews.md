@@ -8,25 +8,25 @@ What I already know, but need to revisit so I don't forget. Maintained by The Pr
 
 | Unit | Source | Next Review | Interval | Streak | Topic / Question |
 | --- | --- | --- | --- | --- | --- |
-| Advanced Phrasal Verbs | `phrasal-verbs-c1.md` | 2026-11-30 | 3 days | 3 | Phrasal Verb: "phase out" (passive voice with system subject) |
-| Articles & Prepositions | `articles-and-prepositions-c1` | 2026-11-30 | 3 days | 2 | Zero article: "work" (uncountable) vs "job" |
-| Advanced Phrasal Verbs | `phrasal-verbs-c1.md` | 2026-12-05 | 15 days | 3 | Phrasal Verb: "run [something] by [someone]" |
-| Articles & Prepositions | `articles-and-prepositions-c1` | 2026-11-28 | 15 days | 4 | Collocation: "good at" + gerund/noun |
+| Articles & Prepositions | `articles-and-prepositions-c1` | 2026-12-03 | 1 day | 2 | Expressing duties: "responsible for" + parallel gerunds |
 | Spontaneous Speaking | `describe-image-framework.md` | 2026-12-02 | 15 days | 3 | SPIC Method: C1 abstract conclusion framing |
-| Articles & Prepositions | `articles-and-prepositions-c1` | 2026-11-26 | 15 days | 4 | Funnel Method (Time): "next Wednesday at 3:00 p.m." |
-| Articles & Prepositions | `articles-and-prepositions-c1` | 2026-11-26 | 15 days | 4 | Container Method (Place): "in Cochabamba, from home" |
-| Advanced Phrasal Verbs | `phrasal-verbs-c1.md` | 2026-11-26 | 15 days | 4 | Phrasal Verb: "iron out" (minor bugs) |
-| Advanced Phrasal Verbs | `phrasal-verbs-c1.md` | 2026-11-26 | 15 days | 4 | Grammar: Inseparable phrasal verb position ("look into it") |
+| Advanced Phrasal Verbs | `phrasal-verbs-c1.md` | 2026-12-05 | 15 days | 3 | Phrasal Verb: "run [something] by [someone]" |
+| Advanced Phrasal Verbs | `phrasal-verbs-c1.md` | 2026-12-09 | 7 days | 4 | Phrasal Verb: "phase out" (passive voice with system subject) |
+| Articles & Prepositions | `articles-and-prepositions-c1` | 2026-12-09 | 7 days | 3 | Zero article: "work" (uncountable) vs "job" |
+| Articles & Prepositions | `articles-and-prepositions-c1` | 2027-01-01 | 30 days | 5 | Funnel Method (Time): "next Wednesday at 3:00 p.m." |
+| Articles & Prepositions | `articles-and-prepositions-c1` | 2027-01-01 | 30 days | 5 | Container Method (Place): "in Cochabamba, from home" |
+| Advanced Phrasal Verbs | `phrasal-verbs-c1.md` | 2027-01-01 | 30 days | 5 | Grammar: Inseparable phrasal verb position ("look into it") |
 
 ## Next Steps
-- Next Session (Monday, 2026-11-30):
+- Next Session (Thursday, 2026-12-03):
   - **Block 1: Failure Pile Priority Clearance (Unassisted):**
-    1. `responsible for` + parallel gerunds (Streak 1 -> GRADUATION ATTEMPT; zero `the`).
-    2. `depend on` + embedded wh- question clause (Streak 0 -> Streak 1; zero `does`, transfer `-s`).
-    3. Uncountable `advice` / `guidance` + `on` (Streak 0 -> Streak 1; zero `a/an`).
+    1. `depend on` + embedded wh- question clause (Streak 1 -> GRADUATION ATTEMPT).
+    2. Uncountable `advice` / `guidance` + `on` (Streak 0 -> Streak 1; noun `advice` vs verb `advise`, zero `a/an`).
+    3. Separable phrasal verb `iron out` + pronoun (`iron it out`, Streak 0 -> Streak 1).
+    4. `good at` + parallel gerunds (`diagnosing... and de-escalating`, Streak 0 -> Streak 1).
   - **Block 2: Spaced Repetition Ladder Checks:**
-    4. Five 15-Day Mastery Checks (Time Funnel, Place Container, `iron out`, `look into it`, `good at`).
-    5. `phase out` + passive voice & `work` vs `job` (3-Day Ladder Checks, due 2026-11-30).
+    5. `responsible for` + parallel gerunds (1-Day Ladder Check, Streak 2).
+    6. SPIC Method: C1 abstract conclusion framing (15-Day Mastery Check, due 2026-12-02).
   - **Block 3: Elsa Forensic Challenges (13 Screenshots Logged 2026-11-21):**
     6. Word Order: Adverbs Splitting Verbs & Objects (*analyze this in detail*, never *analyze in detail this*).
     7. Object Complement Adjective Order (*have 5G technology available*, never *have available 5G*).
@@ -47,8 +47,14 @@ What I already know, but need to revisit so I don't forget. Maintained by The Pr
     20. Possessive `'s` & `helpful in + gerund` (*The team leader's feedback was very helpful in improving...*).
     21. Uncountable `communication` Relapse (*if we don't have effective and open communication*, never *an*).
     22. Noun Adjunct & Quantifier (*artificial intelligence technologies... the entire workflow*, never *intelligent / the all the*).
-  - **Block 6: Mode E (Shadowing & Prosody):**
-    23. Executive engineering narrative prosody notation (`/`, `//`, `CAPS`) + Active Recall reconstruction.
+  - **Block 6: Elsa Speak Challenges (19 Screenshots Logged 2026-12-02):**
+    23. Dependent Preposition `listen to` & Habitual Tense (*listen to podcasts about geopolitics on YouTube*, *listen to what we have on our phone*).
+    24. Platform & Time Prepositions + Compound Order (*on YouTube*, *at other times*, *exercise routine*).
+    25. Subject-Verb & Pronoun Agreement (*A gadget is...*, *The smartwatch is...*, *earbuds -> they help*, *the processor -> it*, *New 5G smartphones -> they*).
+    26. Technical Inquiry Preposition & Modifier (*give me the details on how it performs*, *operating system*).
+    27. Countable Plural `tasks` & `assist with` (*assist us with daily administrative tasks at work*).
+  - **Block 7: Mode E (Shadowing & Prosody):**
+    28. Executive engineering narrative prosody notation (`/`, `//`, `CAPS`) + Active Recall reconstruction.
 
 ## Sessions
 
@@ -77,3 +83,4 @@ What I already know, but need to revisit so I don't forget. Maintained by The Pr
 | 2026-11-27 | Priority Blitz (15m) | 2 Passed (1st try), 2 Returned to fails.md | Passed "work vs. job" (Streak 2, 3-day ladder) and passive "phase out" (Streak 3, 3-day ladder) unassisted. Caught two critical unassisted relapses on 3-day ladder: `depend on` embedded question `does` inversion and `responsible for` rogue `the` + bare verb (`the triage ... and coordinate`); both corrected on retry and returned to `fails.md` at Streak 0. |
 | 2026-11-29 | Emergency Drill (15m) | 1 Passed (1st try), 2 Retries | Advanced `responsible for` + parallel gerunds (`validating... and automating...`, zero `the`) to Streak 1 unassisted in `fails.md`. On `depend on` + embedded wh- clause, dropped `does` cleanly and used S-V order, caught missing 3rd-person `-s` (`enforce` -> `enforces`), passed on retry (Streak 0). Caught double uncountable relapse on 3-day `advice` check (`an advice about a practical guidance`), fixed on retry (`practical advice on`) and moved to `fails.md` (Streak 0). |
 | 2026-11-30 | Marketing Path (`german-flywheel.pdf`) | 4 Mode A Questions | Audited `material/Marketing/german-flywheel.pdf` in English: volume as diagnostic filter, Low vs. High emotional state copywriting, 3-layer stack (COPA AI + Systeme.io + Hotmart webhooks), algorithm volatility & manual US reference modeling fix. Updated `learnings.md` Digital Marketing path to `Worked on`. |
+| 2026-12-02 | Growth Session (60m) | 6 Passed (1st try), 3 Retries, 2 Returned to fails.md | GRADUATED `responsible for` + parallel gerunds to `reviews.md` (Streak 2 unassisted). Advanced `depend on` + embedded wh- clause to Streak 1 unassisted. Advanced `Time Funnel`, `Place Container`, and `look into it` to 30-day Mastery Tier (Streak 5). Advanced `phase out` (passive) & `work vs. job` to 7-day ladder. Caught `advice` vs `advise` + `a guidance` (stays Streak 0), `iron out it` (reset to `fails.md` Streak 0), and `good at diagnose...` (reset to `fails.md` Streak 0); all passed on retry. Cleared Elsa sprint: `analyze [X] in detail`, `let you know if there are any updates`, `want [X] to work` (after catching `will work`), `were smooth` + `made the rollout successful` (after catching `successfully`), and C1 impersonal passive `It is commonly accepted that integrating project management software...`. |
