@@ -100,9 +100,9 @@ When the same type of error appears three times, it is noted here. This is the m
 | 2026-11-27 | `want [something] to work in [software]` | "How do you **want task management to work in** this platform?" | "How do you want the task management works..." | ✅ Passed Drill (2026-12-02) |
 | 2026-11-27 | `helpful in improving [our workflow]` | "The team leader's technical feedback was **very helpful in improving our deployment workflow**." | "The team's leaders feedback was very helpful to improve..." | 🔄 In Review |
 | 2026-12-02 | `listen to podcasts about [topic] on YouTube` | "I enjoy **listening to technical podcasts about AI engineering on YouTube** during my commute." | "listen regarding geopolitical... in YouTube" | 🔄 In Review |
-| 2026-12-02 | `give me the details on how [X] performs` | "Could you **give me the details on how this microservice performs** under peak load?" | "give me the details how it performs" | 🔄 In Review |
+| 2026-12-02 | `give me the details on how [X] performs` | "Could you **give me the details on how this microservice performs** under peak load?" | "give me the details how it performs" | ✅ Passed Drill (2026-12-03) |
 | 2026-12-02 | `spoken English` | "I am actively practicing to elevate my **spoken English** to C1 precision." | "improve my speaking English" | 🔄 In Review |
-| 2026-12-02 | `assist us with daily administrative tasks` | "An AI-powered virtual assistant can **assist us with daily administrative tasks** at work." | "help us in our daily task. In some administrative task at my job" | 🔄 In Review |
+| 2026-12-02 | `assist us with daily administrative tasks` | "An AI-powered virtual assistant can **assist us with daily administrative tasks** at work." | "help us in our daily task. In some administrative task at my job" | ✅ Passed Drill (2026-12-03) |
 
 ---
 

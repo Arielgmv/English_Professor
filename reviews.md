@@ -8,8 +8,8 @@ What I already know, but need to revisit so I don't forget. Maintained by The Pr
 
 | Unit | Source | Next Review | Interval | Streak | Topic / Question |
 | --- | --- | --- | --- | --- | --- |
-| Articles & Prepositions | `articles-and-prepositions-c1` | 2026-12-03 | 1 day | 2 | Expressing duties: "responsible for" + parallel gerunds |
-| Spontaneous Speaking | `describe-image-framework.md` | 2026-12-02 | 15 days | 3 | SPIC Method: C1 abstract conclusion framing |
+| Articles & Prepositions | `articles-and-prepositions-c1` | 2026-12-06 | 3 days | 3 | Expressing duties: "responsible for" + parallel gerunds |
+| Spontaneous Speaking | `describe-image-framework.md` | 2027-01-02 | 30 days | 4 | SPIC Method: C1 abstract conclusion framing |
 | Advanced Phrasal Verbs | `phrasal-verbs-c1.md` | 2026-12-05 | 15 days | 3 | Phrasal Verb: "run [something] by [someone]" |
 | Advanced Phrasal Verbs | `phrasal-verbs-c1.md` | 2026-12-09 | 7 days | 4 | Phrasal Verb: "phase out" (passive voice with system subject) |
 | Articles & Prepositions | `articles-and-prepositions-c1` | 2026-12-09 | 7 days | 3 | Zero article: "work" (uncountable) vs "job" |
@@ -18,15 +18,15 @@ What I already know, but need to revisit so I don't forget. Maintained by The Pr
 | Advanced Phrasal Verbs | `phrasal-verbs-c1.md` | 2027-01-01 | 30 days | 5 | Grammar: Inseparable phrasal verb position ("look into it") |
 
 ## Next Steps
-- Next Session (Thursday, 2026-12-03):
+- Next Session (Friday, 2026-12-04):
   - **Block 1: Failure Pile Priority Clearance (Unassisted):**
-    1. `depend on` + embedded wh- question clause (Streak 1 -> GRADUATION ATTEMPT).
-    2. Uncountable `advice` / `guidance` + `on` (Streak 0 -> Streak 1; noun `advice` vs verb `advise`, zero `a/an`).
-    3. Separable phrasal verb `iron out` + pronoun (`iron it out`, Streak 0 -> Streak 1).
-    4. `good at` + parallel gerunds (`diagnosing... and de-escalating`, Streak 0 -> Streak 1).
-  - **Block 2: Spaced Repetition Ladder Checks:**
-    5. `responsible for` + parallel gerunds (1-Day Ladder Check, Streak 2).
-    6. SPIC Method: C1 abstract conclusion framing (15-Day Mastery Check, due 2026-12-02).
+    1. Uncountable `advice` / `guidance` + `on` (Streak 1 -> GRADUATION ATTEMPT).
+    2. Separable `iron out` + pronoun `it/them` (Streak 1 -> GRADUATION ATTEMPT).
+    3. `good at` + parallel gerunds (Streak 1 -> GRADUATION ATTEMPT).
+    4. `depend on` + embedded wh- question clause (Streak 0 -> Streak 1; no determiner clash).
+  - **Block 2: Remaining Elsa Challenges & Mode E:**
+    5. Remaining 2026-12-02 Elsa gaps (`on YouTube`, `at other times`, `exercise routine`, `earbuds -> they`, `listen to what we have on our phone`).
+    6. Mode E: Shadowing & Prosody + Active Recall reconstruction.
   - **Block 3: Elsa Forensic Challenges (13 Screenshots Logged 2026-11-21):**
     6. Word Order: Adverbs Splitting Verbs & Objects (*analyze this in detail*, never *analyze in detail this*).
     7. Object Complement Adjective Order (*have 5G technology available*, never *have available 5G*).
@@ -84,3 +84,4 @@ What I already know, but need to revisit so I don't forget. Maintained by The Pr
 | 2026-11-29 | Emergency Drill (15m) | 1 Passed (1st try), 2 Retries | Advanced `responsible for` + parallel gerunds (`validating... and automating...`, zero `the`) to Streak 1 unassisted in `fails.md`. On `depend on` + embedded wh- clause, dropped `does` cleanly and used S-V order, caught missing 3rd-person `-s` (`enforce` -> `enforces`), passed on retry (Streak 0). Caught double uncountable relapse on 3-day `advice` check (`an advice about a practical guidance`), fixed on retry (`practical advice on`) and moved to `fails.md` (Streak 0). |
 | 2026-11-30 | Marketing Path (`german-flywheel.pdf`) | 4 Mode A Questions | Audited `material/Marketing/german-flywheel.pdf` in English: volume as diagnostic filter, Low vs. High emotional state copywriting, 3-layer stack (COPA AI + Systeme.io + Hotmart webhooks), algorithm volatility & manual US reference modeling fix. Updated `learnings.md` Digital Marketing path to `Worked on`. |
 | 2026-12-02 | Growth Session (60m) | 6 Passed (1st try), 3 Retries, 2 Returned to fails.md | GRADUATED `responsible for` + parallel gerunds to `reviews.md` (Streak 2 unassisted). Advanced `depend on` + embedded wh- clause to Streak 1 unassisted. Advanced `Time Funnel`, `Place Container`, and `look into it` to 30-day Mastery Tier (Streak 5). Advanced `phase out` (passive) & `work vs. job` to 7-day ladder. Caught `advice` vs `advise` + `a guidance` (stays Streak 0), `iron out it` (reset to `fails.md` Streak 0), and `good at diagnose...` (reset to `fails.md` Streak 0); all passed on retry. Cleared Elsa sprint: `analyze [X] in detail`, `let you know if there are any updates`, `want [X] to work` (after catching `will work`), `were smooth` + `made the rollout successful` (after catching `successfully`), and C1 impersonal passive `It is commonly accepted that integrating project management software...`. |
+| 2026-12-03 | Growth Session (60m) | 8 Passed (1st try), 1 Retry | Advanced `advice` (`offer practical advice`), `iron out` (`iron them out`), and `good at` (`translating... and aligning...`) to Streak 1 unassisted in `fails.md` (all 1 pass from graduation!). Caught determiner clash `what customer's` on `depend on` wh- clause (fixed on retry, reset to Streak 0). Advanced `responsible for` + parallel gerunds to Streak 3 (3-day ladder) and `SPIC Method` conclusion framing to Streak 4 (**30-Day Mastery Tier!**). Cleared Elsa Sprint: `listen to podcasts... geopolitics`, `the processor -> talk about it`, `The laptop's RAM`, `details on how [X] performs`, `daily administrative tasks`, and `virtual assistants... however, they are expensive`. |

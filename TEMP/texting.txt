@@ -156,5 +156,25 @@ The training sessions were smooth and without any issues. Effective and open com
 
 It is commonly accepted that integrating project management software improves cross-team visibility.
 
+Our SSO integration depends on what customer's authentication protocols he's using.
+Our SSO integration depends on what authentication protocols the customer's identity provider supports.
+
+I can offer you practical advice regarding running enterprise UAT sessions.
+
+My team will iron out those minor bugs before tomorrow's demo.
+My team will iron them out before tomorrow's demo.
+
+I'm good at traslating technical jargon into plain English, and aligning engineering and customer teams quickly.
+
+I was responsible for documenting API authentication flows, and verifying webhook payloads during UAT.
+
+Ultimately, shifting data validation to the ingestion boundary eliminates downstream pipeline failures and accelerates customer time-to-value.
+
+I regularly listen to podcasts covering geopolitics and AI engineering via YouTube.
+I regularly listen to podcasts covering geopolitics and AI engineering on YouTube.
+
+I'm reviewing a new enterprise laptop for our engineering team, I think the processor is crucial, let's talk more about it. The laptop's RAM and storage are sufficient for running local containers.
+
+Please, give me the details on how the assistant performs with daily administrative tasks. AI-powered virtual assistants are very useful, however, them are expensive.
 
 
