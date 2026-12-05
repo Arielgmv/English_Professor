@@ -103,6 +103,9 @@ When the same type of error appears three times, it is noted here. This is the m
 | 2026-12-02 | `give me the details on how [X] performs` | "Could you **give me the details on how this microservice performs** under peak load?" | "give me the details how it performs" | ✅ Passed Drill (2026-12-03) |
 | 2026-12-02 | `spoken English` | "I am actively practicing to elevate my **spoken English** to C1 precision." | "improve my speaking English" | 🔄 In Review |
 | 2026-12-02 | `assist us with daily administrative tasks` | "An AI-powered virtual assistant can **assist us with daily administrative tasks** at work." | "help us in our daily task. In some administrative task at my job" | ✅ Passed Drill (2026-12-03) |
+| 2026-12-05 | `conduct regression testing on [module]` | "Before each release, our QA team **conducts regression testing on** the billing module." | "the QA team do a regression testing" | 🔄 In Review |
+| 2026-12-05 | `achieve comprehensive test coverage` | "We agreed to **achieve comprehensive test coverage** before signing off on UAT." | "we agree to do a complete test coverage" | 🔄 In Review |
+| 2026-12-05 | `told [team] what they should focus on` | "I **told the QA team what they should focus on** during security testing." | "I told the QA team to do a complete QA testing" | 🔄 In Review |
 
 ---
 
@@ -198,6 +201,10 @@ When the same type of error appears three times, it is noted here. This is the m
 | 2026-12-02 | Singular S-V Agreement & Compound Order | "The smart watch are amazing... routine exercises" | "The smartwatch is amazing... exercise routine" | Singular subject *smartwatch* takes *is*. Head noun comes last (*exercise routine*). | 2026-12-03 |
 | 2026-12-02 | Countable Plural (`tasks`) & `assist with` | "help us in our daily task. In some administrative task at my job" | "assist us with our daily administrative tasks at work" | *some* + countable noun requires plural *tasks*. Use `assist with` and locative `at work`. Murphy Unit 70A. | 2026-12-03 |
 | 2026-12-02 | Anaphoric `they` vs `these` & Generic Zero Article | "The new 5G smartphones are very useful however. These are expensive." | "New 5G smartphones are very useful; however, they are expensive." | Generic plurals take zero article (Murphy Unit 75A). Refer back to a plural subject with *they*, not *these*. Punctuate `; however,`. | 2026-12-03 |
+| 2026-12-05 | Uncountable QA Nouns (`testing`, `coverage`) | "do a complete QA testing / do a regression testing / do a complete test coverage" | "conduct thorough QA testing / conduct regression testing / achieve full test coverage" | RECURRING TRAP: Abstract/process nouns *testing* and *coverage* are strictly uncountable—NEVER use `a`. Elevate *do* -> *conduct / achieve*. Murphy Unit 70A. | 2026-12-07 |
+| 2026-12-05 | Metric Collocation (`high` vs `big`) | "The defect density... is big" | "The defect density is high" | Quantitative metrics, rates, and densities are *high / low*, never *big / small*. | 2026-12-07 |
+| 2026-12-05 | Collective Subject Agreement (`the QA team`) | "the QA team do..." | "the QA team conducts..." | Singular collective noun *team* takes 3rd-person singular verb (*conducts*) in AmE. | 2026-12-07 |
+| 2026-12-05 | Direct Question Inversion (`can we`, `Does it`) | "how much time we can stay... / it works with any AI agent?" | "how much time can we stay... / Does it work with any AI agent?" | Direct questions REQUIRE auxiliary/modal inversion (*can we*, *Does it work*), unlike indirect embedded clauses. Murphy Unit 49. | 2026-12-07 |
 
 ---
 

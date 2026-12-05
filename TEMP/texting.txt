@@ -177,4 +177,8 @@ I'm reviewing a new enterprise laptop for our engineering team, I think the proc
 
 Please, give me the details on how the assistant performs with daily administrative tasks. AI-powered virtual assistants are very useful, however, them are expensive.
 
+I can offer you practical guidance regarding handling entreprise security audits.
 
+My team will iron them out before Monday's go-live.
+
+I'm good at troubleshooting API failures under pressure, and communicating clear status updates to executives.
