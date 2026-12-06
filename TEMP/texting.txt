@@ -182,3 +182,11 @@ I can offer you practical guidance regarding handling entreprise security audits
 My team will iron them out before Monday's go-live.
 
 I'm good at troubleshooting API failures under pressure, and communicating clear status updates to executives.
+
+I can offer you practical guidance on verifying rollback scripts.
+I can offer you practical advice on verifying rollback scripts.
+
+Our ingestion throughput depends on which payment gateway you're integrating with, because the policies vary wildly.
+Our ingestion throughput depends on what rate limits the payment gateway enforces.
+
+I have finished drafting a new incident escalation playbook for the support team and plan to run it by our staff engineer to review it.
