@@ -8,10 +8,11 @@ What I already know, but need to revisit so I don't forget. Maintained by The Pr
 
 | Unit | Source | Next Review | Interval | Streak | Topic / Question |
 | --- | --- | --- | --- | --- | --- |
-| Articles & Prepositions | `articles-and-prepositions-c1` | 2026-12-07 | 1 day | 2 | Uncountable noun: "advice" / "advice on" |
+| Articles & Prepositions | `articles-and-prepositions-c1` | 2026-12-07 | 1 day | 2 | Collocation: "depend on" + embedded wh- clause |
 | Advanced Phrasal Verbs | `phrasal-verbs-c1.md` | 2026-12-07 | 1 day | 2 | Separable Phrasal Verb: "iron out" + pronoun ("iron them out") |
 | Articles & Prepositions | `articles-and-prepositions-c1` | 2026-12-07 | 1 day | 2 | Collocation: "good at" + parallel gerunds |
-| Articles & Prepositions | `articles-and-prepositions-c1` | 2026-12-06 | 3 days | 3 | Expressing duties: "responsible for" + parallel gerunds |
+| Articles & Prepositions | `articles-and-prepositions-c1` | 2026-12-09 | 3 days | 3 | Uncountable noun: "advice" / "advice on" |
+| Articles & Prepositions | `articles-and-prepositions-c1` | 2026-12-13 | 7 days | 4 | Expressing duties: "responsible for" + parallel gerunds |
 | Advanced Phrasal Verbs | `phrasal-verbs-c1.md` | 2026-12-09 | 7 days | 4 | Phrasal Verb: "phase out" (passive voice with system subject) |
 | Articles & Prepositions | `articles-and-prepositions-c1` | 2026-12-09 | 7 days | 3 | Zero article: "work" (uncountable) vs "job" |
 | Articles & Prepositions | `articles-and-prepositions-c1` | 2027-01-01 | 30 days | 5 | Funnel Method (Time): "next Wednesday at 3:00 p.m." |
@@ -22,11 +23,10 @@ What I already know, but need to revisit so I don't forget. Maintained by The Pr
 
 ## Next Steps
 - Next Session (Monday, 2026-12-07):
-  - **Block 1: Failure Pile Priority Clearance (Unassisted):**
-    1. `depend on` + embedded wh- question clause (Streak 1 -> GRADUATION ATTEMPT).
-  - **Block 2: Spaced Repetition Ladder Checks (Due Dec 6–7):**
-    2. `responsible for` + parallel gerunds (3-Day Check, Streak 3 -> 7-Day Tier).
-    3. `advice` + `on`, `iron out` + pronoun, and `good at` + parallel gerunds (1-Day Checks, Streak 2).
+  - **Block 1: Spaced Repetition 1-Day Checks (`reviews.md` — `fails.md` is 100% empty!):**
+    1. `depend on` + embedded wh- clause (1-Day Check, Streak 2 -> 3-Day Tier).
+    2. `iron out` + pronoun `it/them` (1-Day Check, Streak 2 -> 3-Day Tier).
+    3. `good at` + parallel gerunds (1-Day Check, Streak 2 -> 3-Day Tier).
   - **Block 3: Remaining Elsa Challenges & Mode E:**
     6. Remaining 2026-12-02 Elsa gaps (`on YouTube`, `at other times`, `exercise routine`, `earbuds -> they`, `listen to what we have on our phone`).
     7. Mode E: Shadowing & Prosody + Active Recall reconstruction.
@@ -94,3 +94,4 @@ What I already know, but need to revisit so I don't forget. Maintained by The Pr
 | 2026-12-03 | Growth Session (60m) | 8 Passed (1st try), 1 Retry | Advanced `advice` (`offer practical advice`), `iron out` (`iron them out`), and `good at` (`translating... and aligning...`) to Streak 1 unassisted in `fails.md` (all 1 pass from graduation!). Caught determiner clash `what customer's` on `depend on` wh- clause (fixed on retry, reset to Streak 0). Advanced `responsible for` + parallel gerunds to Streak 3 (3-day ladder) and `SPIC Method` conclusion framing to Streak 4 (**30-Day Mastery Tier!**). Cleared Elsa Sprint: `listen to podcasts... geopolitics`, `the processor -> talk about it`, `The laptop's RAM`, `details on how [X] performs`, `daily administrative tasks`, and `virtual assistants... however, they are expensive`. |
 | 2026-12-04 | Standard Maintenance (30m — Early Wrap) | 2 Graduated, 1 Held | GRADUATED `iron out` + pronoun (`iron them out`) and `good at` + parallel gerunds (`troubleshooting... and communicating...`) back to `reviews.md` (Streak 2 unassisted). Held `advice` at Streak 1 (used zero-article `practical guidance` cleanly, needs direct `advice` pass) and carried `depend on` + wh- clause to Monday. |
 | 2026-12-05 | Emergency Drill (15m) | 3 Passed (100% Unassisted) | GRADUATED `advice + on` (`offer you practical advice on...`) back to `reviews.md` (Streak 2). Advanced `depend on` + embedded wh- clause (`what rate limits the payment gateway enforces`) to Streak 1 in `fails.md`. Advanced `run [something] by [someone]` (`run it by our staff engineer`) to Streak 4 (**30-Day Mastery Tier!**). |
+| 2026-12-06 | Emergency Drill (15m) | 3 Passed (100% Unassisted) | GRADUATED `depend on` + embedded wh- clause (`what webhook retry policies the billing provider enforces`) back to `reviews.md` (Streak 2). **FAILURE PILE IS NOW 100% EMPTY!** Advanced `responsible for` + parallel gerunds (`triaging... and validating...`) to Streak 4 (7-day ladder). Advanced `advice` (`share practical advice regarding...`) to Streak 3 (3-day ladder). |

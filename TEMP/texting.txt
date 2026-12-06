@@ -190,3 +190,10 @@ Our ingestion throughput depends on which payment gateway you're integrating wit
 Our ingestion throughput depends on what rate limits the payment gateway enforces.
 
 I have finished drafting a new incident escalation playbook for the support team and plan to run it by our staff engineer to review it.
+
+Our payment reliability depends on what webhook retry policies the billing provider enforces.
+
+I was responsible for triaging data-mapping defects, and validating production cutover checklists.
+
+I can share you practical advice regarding structuring the root-cause timeline.
+

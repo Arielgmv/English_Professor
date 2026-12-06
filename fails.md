@@ -6,13 +6,7 @@ Getting it right with a hint also counts as a failure.
 
 ## In the Pile
 
-**Date:** 2026-11-27 | **Unit:** Articles & Prepositions
-- **Prompt:** Expressing conditional dependency using "depend on" + embedded wh- question clause (transformed from direct question).
-- **Your Answer:** "Our SSO integration depends on what customer's authentication protocols he's using." (2026-12-03); "Our ingestion throughput depends on what rate limits the payment gateway enforces." (2026-12-05 unassisted pass after embedded-clause redirect).
-- **Correct Answer:** "Our ingestion throughput depends on what rate limits the payment gateway enforces."
-- **Why:** Embedded indirect clauses inside a declarative statement MUST drop `do/does/did`, use affirmative `Subject + Verb` order, and transfer the 3rd-person singular `-s` onto the main verb (`enforces`), ending with a period (Murphy Unit 50). Handled unassisted on 2026-12-05.
-- **Next Review:** 2026-12-07
-- **Streak:** 1 (Needs 1 more unassisted pass on a different day to graduate)
+*(The Failure Pile is currently 100% empty! All active items have graduated to reviews.md.)*
 
 ## Overcome
 Failures that have left the pile. They are not deleted: they are proof that this works.
@@ -35,3 +29,4 @@ Failures that have left the pile. They are not deleted: they are proof that this
 - **2026-12-04:** Separable phrasal verb "iron out" + pronoun ("iron them out") unassisted (Advanced Phrasal Verbs)
 - **2026-12-04:** Collocation "good at" + parallel gerunds unassisted (Articles & Prepositions)
 - **2026-12-05:** Uncountable noun "advice" + dependent preposition "on" unassisted, zero `a/an` (Articles & Prepositions)
+- **2026-12-06:** Collocation "depend on" + embedded wh- clause with affirmative S-V order & `-s` transfer unassisted (Articles & Prepositions)
