@@ -8,13 +8,13 @@ What I already know, but need to revisit so I don't forget. Maintained by The Pr
 
 | Unit | Source | Next Review | Interval | Streak | Topic / Question |
 | --- | --- | --- | --- | --- | --- |
-| Articles & Prepositions | `articles-and-prepositions-c1` | 2026-12-07 | 1 day | 2 | Collocation: "depend on" + embedded wh- clause |
-| Advanced Phrasal Verbs | `phrasal-verbs-c1.md` | 2026-12-07 | 1 day | 2 | Separable Phrasal Verb: "iron out" + pronoun ("iron them out") |
-| Articles & Prepositions | `articles-and-prepositions-c1` | 2026-12-07 | 1 day | 2 | Collocation: "good at" + parallel gerunds |
 | Articles & Prepositions | `articles-and-prepositions-c1` | 2026-12-09 | 3 days | 3 | Uncountable noun: "advice" / "advice on" |
-| Articles & Prepositions | `articles-and-prepositions-c1` | 2026-12-13 | 7 days | 4 | Expressing duties: "responsible for" + parallel gerunds |
 | Advanced Phrasal Verbs | `phrasal-verbs-c1.md` | 2026-12-09 | 7 days | 4 | Phrasal Verb: "phase out" (passive voice with system subject) |
 | Articles & Prepositions | `articles-and-prepositions-c1` | 2026-12-09 | 7 days | 3 | Zero article: "work" (uncountable) vs "job" |
+| Articles & Prepositions | `articles-and-prepositions-c1` | 2026-12-10 | 3 days | 3 | Collocation: "depend on" + embedded wh- clause |
+| Advanced Phrasal Verbs | `phrasal-verbs-c1.md` | 2026-12-10 | 3 days | 3 | Separable Phrasal Verb: "iron out" + pronoun ("iron them out") |
+| Articles & Prepositions | `articles-and-prepositions-c1` | 2026-12-10 | 3 days | 3 | Collocation: "good at" + parallel gerunds |
+| Articles & Prepositions | `articles-and-prepositions-c1` | 2026-12-13 | 7 days | 4 | Expressing duties: "responsible for" + parallel gerunds |
 | Articles & Prepositions | `articles-and-prepositions-c1` | 2027-01-01 | 30 days | 5 | Funnel Method (Time): "next Wednesday at 3:00 p.m." |
 | Articles & Prepositions | `articles-and-prepositions-c1` | 2027-01-01 | 30 days | 5 | Container Method (Place): "in Cochabamba, from home" |
 | Advanced Phrasal Verbs | `phrasal-verbs-c1.md` | 2027-01-01 | 30 days | 5 | Grammar: Inseparable phrasal verb position ("look into it") |
@@ -22,14 +22,21 @@ What I already know, but need to revisit so I don't forget. Maintained by The Pr
 | Advanced Phrasal Verbs | `phrasal-verbs-c1.md` | 2027-01-04 | 30 days | 4 | Phrasal Verb: "run [something] by [someone]" |
 
 ## Next Steps
-- Next Session (Monday, 2026-12-07):
-  - **Block 1: Spaced Repetition 1-Day Checks (`reviews.md` — `fails.md` is 100% empty!):**
-    1. `depend on` + embedded wh- clause (1-Day Check, Streak 2 -> 3-Day Tier).
-    2. `iron out` + pronoun `it/them` (1-Day Check, Streak 2 -> 3-Day Tier).
-    3. `good at` + parallel gerunds (1-Day Check, Streak 2 -> 3-Day Tier).
-  - **Block 3: Remaining Elsa Challenges & Mode E:**
-    6. Remaining 2026-12-02 Elsa gaps (`on YouTube`, `at other times`, `exercise routine`, `earbuds -> they`, `listen to what we have on our phone`).
-    7. Mode E: Shadowing & Prosody + Active Recall reconstruction.
+- Next Session (Tuesday/Wednesday, 2026-12-08–09):
+  - **Block 1: Spaced Repetition Checks (Due Dec 9 — `fails.md` is 100% empty!):**
+    1. Uncountable noun `advice` / `advice on` (3-Day Check, Streak 3 -> 7-Day Tier).
+    2. `phase out` (passive voice with system subject, 7-Day Check, Streak 4 -> 15-Day Tier).
+    3. Zero article: `work` vs. `job` (7-Day Check, Streak 3 -> 15-Day Tier).
+  - **Block 2: Elsa Forensic Sprint (15 Screenshots Logged 2026-12-07):**
+    4. Verb-Object Adjacency & Complement Order (*have this Python script ready*, *try the smoke tests first*).
+    5. Countable Plurals & Noun Adjuncts (*some Python scripts*, *development team*, *repetitive tasks*).
+    6. Plural Demonstrative & Present Perfect (*These metrics helped*, *I have noticed that we can conduct testing*).
+    7. Preposition + Gerund & Updates (*I will also talk to my team about automating...*, *let you know about any updates*).
+    8. Passive Infinitive Idiom (*some people are lucky enough to be born with it*).
+  - **Block 3: Mode D (STAR Interview Audit) or Marketing Path Application:**
+    9. Mode D behavioral interview story (UAT / onboarding / incident escalation) OR Marketing Path Spanish hook workshop (`german-flywheel.pdf`).
+  - **Block 4: Mode E (Shadowing & Prosody):**
+    10. New executive prosody passage + Active Recall reconstruction.
   - **Block 3: Elsa Forensic Challenges (13 Screenshots Logged 2026-11-21):**
     6. Word Order: Adverbs Splitting Verbs & Objects (*analyze this in detail*, never *analyze in detail this*).
     7. Object Complement Adjective Order (*have 5G technology available*, never *have available 5G*).
@@ -95,3 +102,4 @@ What I already know, but need to revisit so I don't forget. Maintained by The Pr
 | 2026-12-04 | Standard Maintenance (30m — Early Wrap) | 2 Graduated, 1 Held | GRADUATED `iron out` + pronoun (`iron them out`) and `good at` + parallel gerunds (`troubleshooting... and communicating...`) back to `reviews.md` (Streak 2 unassisted). Held `advice` at Streak 1 (used zero-article `practical guidance` cleanly, needs direct `advice` pass) and carried `depend on` + wh- clause to Monday. |
 | 2026-12-05 | Emergency Drill (15m) | 3 Passed (100% Unassisted) | GRADUATED `advice + on` (`offer you practical advice on...`) back to `reviews.md` (Streak 2). Advanced `depend on` + embedded wh- clause (`what rate limits the payment gateway enforces`) to Streak 1 in `fails.md`. Advanced `run [something] by [someone]` (`run it by our staff engineer`) to Streak 4 (**30-Day Mastery Tier!**). |
 | 2026-12-06 | Emergency Drill (15m) | 3 Passed (100% Unassisted) | GRADUATED `depend on` + embedded wh- clause (`what webhook retry policies the billing provider enforces`) back to `reviews.md` (Streak 2). **FAILURE PILE IS NOW 100% EMPTY!** Advanced `responsible for` + parallel gerunds (`triaging... and validating...`) to Streak 4 (7-day ladder). Advanced `advice` (`share practical advice regarding...`) to Streak 3 (3-day ladder). |
+| 2026-12-07 | Deep Dive (2h+) | 7 Drills + Mode B + Mode E Complete | **FAILURE PILE REMAINS 100% EMPTY!** Advanced `depend on` + wh- clause, `iron out` + pronoun (`iron them out`), and `good at` + parallel gerunds to Streak 3 (3-day ladder) unassisted. Cleared Elsa QA & Forensic Sprint: `conduct regression testing`, `achieve comprehensive test coverage` (caught `we are agreed` -> `we agreed`), `defect density is high`, `told the QA team what they should focus on` (caught `why` -> `what`), direct inversion (`Does it work... how long can we retain...`), and `on YouTube / exercise routine / at other times / listen to what I have on my phone`. Executed C1 Mode B client escalation email to Elena Rostova (429 rate-limit translation) and 100% verbatim Mode E Shadowing & Active Recall reconstruction. |

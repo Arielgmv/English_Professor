@@ -99,13 +99,16 @@ When the same type of error appears three times, it is noted here. This is the m
 | 2026-11-27 | `specialize in tailoring solutions for [customers]` | "Leveraging AI, our engineering consultancy **specializes in tailoring solutions for enterprise customers**." | "Along with the AI, we specialize in tailoring solutions..." | 🔄 In Review |
 | 2026-11-27 | `want [something] to work in [software]` | "How do you **want task management to work in** this platform?" | "How do you want the task management works..." | ✅ Passed Drill (2026-12-02) |
 | 2026-11-27 | `helpful in improving [our workflow]` | "The team leader's technical feedback was **very helpful in improving our deployment workflow**." | "The team's leaders feedback was very helpful to improve..." | 🔄 In Review |
-| 2026-12-02 | `listen to podcasts about [topic] on YouTube` | "I enjoy **listening to technical podcasts about AI engineering on YouTube** during my commute." | "listen regarding geopolitical... in YouTube" | 🔄 In Review |
+| 2026-12-02 | `listen to podcasts about [topic] on YouTube` | "I enjoy **listening to technical podcasts about AI engineering on YouTube** during my commute." | "listen regarding geopolitical... in YouTube" | ✅ Passed Drill (2026-12-07) |
 | 2026-12-02 | `give me the details on how [X] performs` | "Could you **give me the details on how this microservice performs** under peak load?" | "give me the details how it performs" | ✅ Passed Drill (2026-12-03) |
 | 2026-12-02 | `spoken English` | "I am actively practicing to elevate my **spoken English** to C1 precision." | "improve my speaking English" | 🔄 In Review |
 | 2026-12-02 | `assist us with daily administrative tasks` | "An AI-powered virtual assistant can **assist us with daily administrative tasks** at work." | "help us in our daily task. In some administrative task at my job" | ✅ Passed Drill (2026-12-03) |
-| 2026-12-05 | `conduct regression testing on [module]` | "Before each release, our QA team **conducts regression testing on** the billing module." | "the QA team do a regression testing" | 🔄 In Review |
-| 2026-12-05 | `achieve comprehensive test coverage` | "We agreed to **achieve comprehensive test coverage** before signing off on UAT." | "we agree to do a complete test coverage" | 🔄 In Review |
-| 2026-12-05 | `told [team] what they should focus on` | "I **told the QA team what they should focus on** during security testing." | "I told the QA team to do a complete QA testing" | 🔄 In Review |
+| 2026-12-05 | `conduct regression testing on [module]` | "Before each release, our QA team **conducts regression testing on** the billing module." | "the QA team do a regression testing" | ✅ Passed Drill (2026-12-07) |
+| 2026-12-05 | `achieve comprehensive test coverage` | "We agreed to **achieve comprehensive test coverage** before signing off on UAT." | "we agree to do a complete test coverage" | ✅ Passed Drill (2026-12-07) |
+| 2026-12-05 | `told [team] what they should focus on` | "I **told the QA team what they should focus on** during security testing." | "I told the QA team to do a complete QA testing" | ✅ Passed Drill (2026-12-07) |
+| 2026-12-07 | `have [X] ready to implement` | "We **have this Python script ready to implement** across our staging pipeline." | "We have ready this Python script to implement" | 🔄 In Review |
+| 2026-12-07 | `talk to my team about automating [tests]` | "I will also **talk to my team about automating** our regression smoke tests." | "also I will talk inside my team to try to automate" | 🔄 In Review |
+| 2026-12-07 | `help my teammates automate repetitive tasks` | "I always **help my teammates automate repetitive tasks** so they can focus on core architecture." | "automate repetitive task so they can I focus" | 🔄 In Review |
 
 ---
 
@@ -205,6 +208,11 @@ When the same type of error appears three times, it is noted here. This is the m
 | 2026-12-05 | Metric Collocation (`high` vs `big`) | "The defect density... is big" | "The defect density is high" | Quantitative metrics, rates, and densities are *high / low*, never *big / small*. | 2026-12-07 |
 | 2026-12-05 | Collective Subject Agreement (`the QA team`) | "the QA team do..." | "the QA team conducts..." | Singular collective noun *team* takes 3rd-person singular verb (*conducts*) in AmE. | 2026-12-07 |
 | 2026-12-05 | Direct Question Inversion (`can we`, `Does it`) | "how much time we can stay... / it works with any AI agent?" | "how much time can we stay... / Does it work with any AI agent?" | Direct questions REQUIRE auxiliary/modal inversion (*can we*, *Does it work*), unlike indirect embedded clauses. Murphy Unit 49. | 2026-12-07 |
+| 2026-12-07 | Verb-Object Adjacency & Complement Order (Relapse) | "have ready this Python script / try first with the smoke test" | "have this Python script ready / try the smoke tests first" | Transitive verb + direct object MUST stay adjacent (`[Verb] + [Object] + [Adjective/Adverb]`). Murphy Unit 109. | 2026-12-09 |
+| 2026-12-07 | Countable Plurals & Noun Adjuncts | "some Python script... developers team / repetitive task" | "some Python scripts... development team / repetitive tasks" | Countable nouns after *some* or generic plurals require `-s`. Use *development team* (not *developers team*). | 2026-12-09 |
+| 2026-12-07 | Plural Demonstrative & Present Perfect | "This metrics helped... I notice that we can do the testing" | "These metrics helped... I have noticed that we can conduct testing" | Plural *metrics* takes *These* (Murphy Unit 74). Ongoing observation takes Present Perfect *have noticed* (Murphy Unit 7). | 2026-12-09 |
+| 2026-12-07 | `talk to [sb] about [verb-ing]` & `let you know about` | "also I will talk inside my team... let you know for any update" | "I will also talk to my team about automating... let you know about any updates" | Mid-position *also* (Murphy Unit 110); `talk to [sb] about [verb-ing]` (Murphy Unit 133A); `let you know about/if`. | 2026-12-09 |
+| 2026-12-07 | Spanish Calque Idiom (`be born with`) | "some persons had the lucky to born with it" | "some people are lucky enough to be born with it" | Use *people* (not *persons*) and passive infinitive *to be born with* (*lucky enough to be born with*). | 2026-12-09 |
 
 ---
 
