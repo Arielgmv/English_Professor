@@ -217,5 +217,9 @@ The wireless earbuds are great because they help me listen to technical podcats 
 
 Hi Elena, I completely understand how stressful this is with your CFO's Thursday sign-off approaching, and our team is on it right now. The 40% failure happened because the payroll sync sent bursts faster than the staging limit of 100 request per minute, causing the endpoint to pause incoming traffic temporarily. We are looking into the batch pacing right away and ironing out the retry behaviour, and the exact fix timeline depends on how quickly we can adjust the batching logic and confirm the pacing thresholds with your team. Once patched, our QA team will conduct regression testing across full payroll batches ahead of Thursday's sign-off so you can move into Friday's cutover with confidence.
 
+I have this Python automation script ready and prepare to implemented it, and I will try the smoke tests first.
 
+These metrics have helped the development team significantly. I have noticed the team can conduct testing much faster.
+
+I will also talk to my team about automating repetitive tasks, and let them know if there are any updates.
 

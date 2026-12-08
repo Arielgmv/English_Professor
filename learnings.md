@@ -106,8 +106,8 @@ When the same type of error appears three times, it is noted here. This is the m
 | 2026-12-05 | `conduct regression testing on [module]` | "Before each release, our QA team **conducts regression testing on** the billing module." | "the QA team do a regression testing" | ✅ Passed Drill (2026-12-07) |
 | 2026-12-05 | `achieve comprehensive test coverage` | "We agreed to **achieve comprehensive test coverage** before signing off on UAT." | "we agree to do a complete test coverage" | ✅ Passed Drill (2026-12-07) |
 | 2026-12-05 | `told [team] what they should focus on` | "I **told the QA team what they should focus on** during security testing." | "I told the QA team to do a complete QA testing" | ✅ Passed Drill (2026-12-07) |
-| 2026-12-07 | `have [X] ready to implement` | "We **have this Python script ready to implement** across our staging pipeline." | "We have ready this Python script to implement" | 🔄 In Review |
-| 2026-12-07 | `talk to my team about automating [tests]` | "I will also **talk to my team about automating** our regression smoke tests." | "also I will talk inside my team to try to automate" | 🔄 In Review |
+| 2026-12-07 | `have [X] ready to implement` | "We **have this Python script ready to implement** across our staging pipeline." | "We have ready this Python script to implement" | ✅ Passed Drill (2026-12-08) |
+| 2026-12-07 | `talk to my team about automating [tests]` | "I will also **talk to my team about automating** our regression smoke tests." | "also I will talk inside my team to try to automate" | ✅ Passed Drill (2026-12-08) |
 | 2026-12-07 | `help my teammates automate repetitive tasks` | "I always **help my teammates automate repetitive tasks** so they can focus on core architecture." | "automate repetitive task so they can I focus" | 🔄 In Review |
 
 ---
