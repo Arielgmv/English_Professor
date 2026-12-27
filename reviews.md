@@ -8,9 +8,7 @@ What I already know, but need to revisit so I don't forget. Maintained by The Pr
 
 | Unit | Source | Next Review | Interval | Streak | Topic / Question |
 | --- | --- | --- | --- | --- | --- |
-| Articles & Prepositions | `articles-and-prepositions-c1` | 2026-12-10 | 3 days | 3 | Collocation: "depend on" + embedded wh- clause |
-| Advanced Phrasal Verbs | `phrasal-verbs-c1.md` | 2026-12-10 | 3 days | 3 | Separable Phrasal Verb: "iron out" + pronoun ("iron them out") |
-| Articles & Prepositions | `articles-and-prepositions-c1` | 2026-12-10 | 3 days | 3 | Collocation: "good at" + parallel gerunds |
+| Articles & Prepositions | `articles-and-prepositions-c1` | 2027-01-03 | 7 days | 4 | Collocation: "depend on" + embedded wh- clause |
 | Articles & Prepositions | `articles-and-prepositions-c1` | 2026-12-13 | 7 days | 4 | Expressing duties: "responsible for" + parallel gerunds |
 | Articles & Prepositions | `articles-and-prepositions-c1` | 2026-12-16 | 7 days | 4 | Uncountable noun: "advice" / "advice on" |
 | Advanced Phrasal Verbs | `phrasal-verbs-c1.md` | 2026-12-24 | 15 days | 5 | Phrasal Verb: "phase out" (passive voice with system subject) |
@@ -22,17 +20,24 @@ What I already know, but need to revisit so I don't forget. Maintained by The Pr
 | Advanced Phrasal Verbs | `phrasal-verbs-c1.md` | 2027-01-04 | 30 days | 4 | Phrasal Verb: "run [something] by [someone]" |
 
 ## Next Steps
-- Next Session (Thursday, 2026-12-10):
-  - **Block 1: Spaced Repetition 3-Day Checks (Due Dec 10 — `fails.md` is 100% empty!):**
-    1. `depend on` + embedded wh- clause (3-Day Check, Streak 3 -> 7-Day Tier).
-    2. Separable `iron out` + pronoun `it/them` (3-Day Check, Streak 3 -> 7-Day Tier).
-    3. `good at` + parallel gerunds (3-Day Check, Streak 3 -> 7-Day Tier).
-  - **Block 2: Elsa Forensic Sprint (15 Screenshots Logged 2026-12-07):**
-    4. Verb-Object Adjacency & Complement Order (*have this Python script ready*, *try the smoke tests first*).
-    5. Countable Plurals & Noun Adjuncts (*some Python scripts*, *development team*, *repetitive tasks*).
-    6. Plural Demonstrative & Present Perfect (*These metrics helped*, *I have noticed that we can conduct testing*).
-    7. Preposition + Gerund & Updates (*I will also talk to my team about automating...*, *let you know about any updates*).
-    8. Passive Infinitive Idiom (*some people are lucky enough to be born with it*).
+- Next Session (Monday, 2026-12-28):
+  - **Block 1: Failure Pile (`fails.md` — 2 items due Dec 28, clear first!):**
+    1. Separable Phrasal Verb `iron out` + pronoun (`iron them out`, Streak 0 -> 1).
+    2. Collocation `good at` + parallel gerunds (`good at [V-ing] and [V-ing]`, Streak 0 -> 1) + zero plural `-s` on adjectives (`non-technical stakeholders`).
+  - **Block 2: Remaining Overdue Spaced Repetition Checks (4 items due Dec 13–24):**
+    3. *Dec 13 & 16 (7-Day):* `responsible for` + parallel gerunds, uncountable `advice / advice on`.
+    4. *Dec 24 (15-Day):* passive `phase out`, zero-article `work` vs `job`.
+  - **Block 3: Elsa Forensic Sprint (30 Screenshots Logged 2026-12-27):**
+    4. Confirmed Pattern — Uncountable `a/an` (*feedback*, *contingency plan / planning*, *motivation*, *do exercise* — Murphy Unit 70A–B).
+    5. Confirmed Pattern — 3rd Conditional & No `will` in `if`-clauses (*If we had discussed this earlier, we could have prevented it* — Murphy Units 38 & 40).
+    6. Confirmed Pattern — Verb-Object Adjacency (*do my workout with weights almost every day* — Murphy Unit 109A–B).
+    7. High-Frequency Traps: `describe [sth] to me` (Murphy Unit 132A–B), `consider + -ing` (Murphy Unit 53), negative purpose `in order not to / to avoid + -ing` (never `to don't`, Murphy Unit 64 & 54), `focus on` / `work on the front end` (Murphy Unit 135), `be + polite` (Murphy Unit 99/101), `at home` (Murphy Unit 125A).
+  - **Block 3: Elsa Forensic Sprint (15 Screenshots Logged 2026-12-09):**
+    4. Phrasal Verb & Preposition (*set up a meeting to talk about how to implement it*, never *set off* / *talk how*).
+    5. Relative Clause Resumptive Pronoun (*the latest issue we faced*, *the issues we face*, never *we face it*).
+    6. Counterfactual 2nd Conditional (*If it were not for [X], I would [verb]*, never *will*).
+    7. Past `As I mentioned`, Dummy `It` (`It will be very easy`), & Mid-Position `also` (`you will also receive`, `can also test it`).
+    8. `one of + PLURAL` (`One of our customers`), `Technical precision is very important`, `concise language` vs `conscious`, & `feed your data warehouse` / `suspicious activity`.
   - **Block 3: Mode D (STAR Interview Audit) or Marketing Path Application:**
     9. Mode D behavioral interview story (UAT / onboarding / incident escalation) OR Marketing Path Spanish hook workshop (`german-flywheel.pdf`).
   - **Block 4: Mode E (Shadowing & Prosody):**
@@ -105,3 +110,4 @@ What I already know, but need to revisit so I don't forget. Maintained by The Pr
 | 2026-12-07 | Deep Dive (2h+) | 7 Drills + Mode B + Mode E Complete | **FAILURE PILE REMAINS 100% EMPTY!** Advanced `depend on` + wh- clause, `iron out` + pronoun (`iron them out`), and `good at` + parallel gerunds to Streak 3 (3-day ladder) unassisted. Cleared Elsa QA & Forensic Sprint: `conduct regression testing`, `achieve comprehensive test coverage` (caught `we are agreed` -> `we agreed`), `defect density is high`, `told the QA team what they should focus on` (caught `why` -> `what`), direct inversion (`Does it work... how long can we retain...`), and `on YouTube / exercise routine / at other times / listen to what I have on my phone`. Executed C1 Mode B client escalation email to Elena Rostova (429 rate-limit translation) and 100% verbatim Mode E Shadowing & Active Recall reconstruction. |
 | 2026-12-08 | Rapid-Fire Blitz (15m) | 3 Elsa Patterns Cleared | Cleared top 3 patterns from Dec 7 screenshots: `have [this Python script] ready to implement` (word order locked; trimmed `and prepare` / `try the smoke tests first`), `These metrics have helped the development team... I have noticed the team can conduct testing` (100% spotless), and `I will also talk to my team about automating repetitive tasks and let them know if there are any updates` (100% spotless). Failure pile remains 100% empty. |
 | 2026-12-09 | Priority Blitz (15m) | 3 Passed (100% Unassisted) | **FAILURE PILE REMAINS 100% EMPTY!** Advanced `advice` (`share helpful advice with you...`, trimmed redundant `tips`) to Streak 4 (7-day ladder). Advanced passive `phase out` (`Our legacy XML import module will be phased out over the next two quarters`) to Streak 5 (**15-day ladder!**). Advanced `work vs. job` (`a new remote job... impactful technical work`, trimmed redundant `position`) to Streak 4 (**15-day ladder!**). |
+| 2026-12-27 | Elsa Forensics + Priority Blitz (15m) | 1 Passed, 2 Returned to fails.md | Triaged 30 Elsa screenshots (logged 12 `#basic-gap` clusters, 7 `#sentence-mining` chunks, and 3 confirmed patterns: uncountable `a/an`, V-O adjacency split, conditional `will`). Advanced `depend on` + embedded wh- clause (`depends on how clean your legacy export is`) to 7-day ladder (Streak 4, due 2027-01-03). Returned `iron out` + pronoun (reverted to formal *resolve*; fixed on retry `iron them out`) and `good at` + parallel gerunds (used `for handling` instead of parallel `and [V-ing]` + Spanish plural adjective `non-technicals stakeholders`) to `fails.md` at Streak 0 (due 2026-12-28). |

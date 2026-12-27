@@ -232,4 +232,12 @@ Our legacy XML import module will be phased out over the next two quarters.
 
 I'm looking for a new remote position job, because I want to focus on impactful technical work every day.
 
+The data migration depends on how clean your legacy export is.
 
+Yes, we noticed these three minor webhook formatting bugs in our staging environment. We will resolve those minor issues and roll out the update before Friday.
+Yes, we noticed these three minor webhook formatting bugs in our staging environment. We will iron them out before rolling out the update on Friday.
+
+My biggest strengths during a rocky enterprise onboarding are that I am capable of handling high-stakes escalations calmly, translating raw logs into executive updates, and unblocking integration teams before cutover.
+
+I'm good at traslating technical jargon into plain English.
+I'm good at traslating technical jargon into plain English for handling outages with non-technicals stakeholders.

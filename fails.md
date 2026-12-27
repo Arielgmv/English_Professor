@@ -6,7 +6,23 @@ Getting it right with a hint also counts as a failure.
 
 ## In the Pile
 
-*(The Failure Pile is currently 100% empty! All active items have graduated to reviews.md.)*
+### 1. Separable Phrasal Verb: "iron out" + pronoun ("iron them out")
+- **Unit / Source:** Advanced Phrasal Verbs (`material/English-c1/phrasal-verbs-c1.md` — §II "Fixing and refining" & §V "Separable Phrasal Verbs"; Murphy Unit 137D)
+- **Date Failed:** 2026-12-27 (3-Day Review Relapse from Dec 10)
+- **What you answered:** *"We will resolve those minor issues and roll out the update before Friday."* (Used formal verb *resolve* + noun phrase instead of the separable phrasal verb + pronoun *them*.)
+- **Correct Answer:** *"We will **iron them out** before Friday."* (Verb + pronoun + particle mandatory sandwich order.)
+- **Why it failed:** Reverted to B2 formal verb (*resolve*) + noun phrase instead of recalling the C1 separable phrasal verb for fixing minor issues (*iron out*) and placing the plural pronoun (*them*) between verb and particle.
+- **Streak:** 0 / 2
+- **Next Review:** 2026-12-28
+
+### 2. Collocation: "good at" + parallel gerunds (`and [verb-ing]`)
+- **Unit / Source:** Articles & Prepositions (`material/English-c1/articles-and-prepositions-c1.md` — §III.1; Murphy Unit 131B & Unit 60A)
+- **Date Failed:** 2026-12-27 (3-Day Review Relapse from Dec 10)
+- **What you answered:** *"I'm good at traslating technical jargon into plain English for handling outages with non-technicals stakeholders."*
+- **Correct Answer:** *"I'm good at **translating** technical jargon into plain English **and managing/handling** outages with **non-technical** stakeholders."*
+- **Why it failed:** Used a purpose clause (`for handling`) instead of coordinating two parallel gerunds under `good at` (`translating ... and handling ...`), plus Spanish adjective pluralization (`non-technicals` → `non-technical`) and spelling (`traslating` → `translating`).
+- **Streak:** 0 / 2
+- **Next Review:** 2026-12-28
 
 ## Overcome
 Failures that have left the pile. They are not deleted: they are proof that this works.
